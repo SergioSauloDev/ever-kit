@@ -31,13 +31,13 @@ Every contribution, no matter the amount, helps me continue improving the projec
 ### 💵 USDT (TRC20)
 
 ```
-TN99XFJ9GMDrtV142ayukZy8TrcHQya8Mw
+THBAgxpKgJaMhrFW6aqxaXsvS7G5BAbJrv
 ```
 
 ### ₿ Bitcoin (BTC)
 
 ```
-bc1q5m707m52k59use0mw4ukvv0zps0m2ccyxspzya
+bc1qn3pd5kqn58pmlg3yqyf293ygf7nhjzdakj6j7n
 ```
 
 > ⚠️ **Please make sure to use the correct network when sending funds. Transfers made through an incorrect network may result in the permanent loss of your funds.**
